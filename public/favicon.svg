@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Kim Sangheon Portfolio Favicon">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#1F2430" />
+      <stop offset="100%" stop-color="#11151E" />
+    </linearGradient>
+    <linearGradient id="gold" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#E3B450" />
+      <stop offset="100%" stop-color="#F8D57E" />
+    </linearGradient>
+  </defs>
+  <rect x="2" y="2" width="60" height="60" rx="14" fill="url(#bg)" />
+  <rect x="3" y="3" width="58" height="58" rx="13" fill="none" stroke="#2A303D" />
+  <path
+    d="M20 14v36h6V35l14 15h9L32.5 32 48 14h-9L26 28V14z"
+    fill="url(#gold)"
+  />
+</svg>
