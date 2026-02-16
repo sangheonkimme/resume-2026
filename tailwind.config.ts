@@ -14,8 +14,26 @@ export default {
     },
     extend: {
       fontFamily: {
-        serif: ['Noto Serif KR', 'serif'],
-        sans: ['Inter', 'sans-serif'],
+        serif: [
+          "Pretendard",
+          "-apple-system",
+          "BlinkMacSystemFont",
+          "Segoe UI",
+          "Apple SD Gothic Neo",
+          "Noto Sans KR",
+          "Malgun Gothic",
+          "sans-serif",
+        ],
+        sans: [
+          "Pretendard",
+          "-apple-system",
+          "BlinkMacSystemFont",
+          "Segoe UI",
+          "Apple SD Gothic Neo",
+          "Noto Sans KR",
+          "Malgun Gothic",
+          "sans-serif",
+        ],
       },
       colors: {
         border: "hsl(var(--border))",
